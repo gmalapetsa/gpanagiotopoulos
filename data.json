@@ -1,4 +1,269 @@
 {
   "profile": null,
-  "articles": []
+  "articles": [
+    {
+      "id": "alfavita-570812",
+      "status": "published",
+      "title": "Η αυστηρότητα του κράτους έχει κοινωνική διεύθυνση",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2026-12-07",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/570812_i-aystirotita-toy-kratoys-ehei-koinoniki-dieythynsi",
+      "excerpt": "Με αφορμή την περίπτωση ενός καρκινοπαθούς που φυλακίστηκε για τη σφαγή μιας γίδας, το άρθρο αντιπαραβάλλει την αυστηρότητα απέναντι στους αδύναμους με τις συχνές υποθέσεις διαφθοράς και αναδεικνύει την πολιτική ευθύνη της κυβέρνησης για την άνιση πρόσβαση στη δικαιοσύνη.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/570812_i-aystirotita-toy-kratoys-ehei-koinoniki-dieythynsi)"
+    },
+    {
+      "id": "alfavita-567345",
+      "status": "published",
+      "title": "Η Δυτική Ελλάδα και η άνιση γεωγραφία της υγείας",
+      "category": "Ανάπτυξη & Περιφέρεια",
+      "date": "2026-11-09",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/epimorfosi/567345_i-dytiki-ellada-kai-i-anisi-geografia-tis-ygeias",
+      "excerpt": "Η άνιση πρόσβαση στην υγεία στη Δυτική Ελλάδα δεν είναι μοίρα της γεωγραφίας αλλά αποτέλεσμα μιας οργάνωσης που ευνοεί τα μεγάλα νοσοκομεία. Το άρθρο προτείνει ενίσχυση της πρωτοβάθμιας φροντίδας, κατ' οίκον περίθαλψη και τηλεϊατρική.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/epimorfosi/567345_i-dytiki-ellada-kai-i-anisi-geografia-tis-ygeias)"
+    },
+    {
+      "id": "alfavita-565942",
+      "status": "published",
+      "title": "Η άλλη όψη της επιτυχίας. Εξουσία, προνόμια και διαφθορά",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2026-10-27",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/epimorfosi/565942_i-alli-opsi-tis-epityhias-exoysia-pronomia-kai-diafthora",
+      "excerpt": "Όταν η οικονομική επιτυχία και η πολιτική εξουσία αλληλοενισχύονται, γεννιούνται προνομιακές σχέσεις και ανοχή στη διαφθορά. Το άρθρο ζητά αποτελεσματική εποπτεία από την πολιτεία και ίδιους κανόνες για όλους.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/epimorfosi/565942_i-alli-opsi-tis-epityhias-exoysia-pronomia-kai-diafthora)"
+    },
+    {
+      "id": "alfavita-564803",
+      "status": "published",
+      "title": "Ανάπτυξη για ποιους; Το μέλλον της μικρής επιχειρηματικότητας",
+      "category": "Ανάπτυξη & Περιφέρεια",
+      "date": "2026-10-19",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/564803_anaptyxi-gia-poioys-mellon-tis-mikris-epiheirimatikotitas",
+      "excerpt": "Η ανάπτυξη πρέπει να κρίνεται από το αν ωφελεί και τη μικρή επιχειρηματικότητα, όχι μόνο τους ισχυρούς. Το άρθρο προτείνει περιφερειακές πολιτικές που ενισχύουν την παραγωγικότητα και δημιουργούν πραγματικές ευκαιρίες για τις μικρές επιχειρήσεις.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/564803_anaptyxi-gia-poioys-mellon-tis-mikris-epiheirimatikotitas)"
+    },
+    {
+      "id": "alfavita-561985",
+      "status": "published",
+      "title": "Δεκατρείς Περιφέρειες, μία άνιση χώρα",
+      "category": "Ανάπτυξη & Περιφέρεια",
+      "date": "2026-09-27",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/561985_dekatreis-perifereies-mia-anisi-hora",
+      "excerpt": "Η συγκέντρωση των οικονομικών ευκαιριών στην Αττική και σε λίγες ακόμη περιοχές περιορίζει την ανάπτυξη όλης της χώρας. Το άρθρο προτείνει εθνική στρατηγική χωρικής σύγκλισης, ώστε οι περιφέρειες να κρατούν τον πληθυσμό τους.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/561985_dekatreis-perifereies-mia-anisi-hora)"
+    },
+    {
+      "id": "alfavita-560208",
+      "status": "published",
+      "title": "Η νέα εκπαιδευτική χρονιά και το πραγματικό πολιτικό στοίχημα",
+      "category": "Εκπαίδευση",
+      "date": "2026-09-15",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/560208_i-nea-ekpaideytiki-hronia-kai-pragmatiko-politiko-stoihima",
+      "excerpt": "Η εκπαιδευτική πολιτική δείχνει πώς αντιλαμβάνεται μια κυβέρνηση τη δημοκρατία και τη γνώση. Το πραγματικό στοίχημα είναι να πειστούν οι νέοι ότι η μόρφωσή τους έχει αξία και ότι υπάρχει μέλλον στη χώρα.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/560208_i-nea-ekpaideytiki-hronia-kai-pragmatiko-politiko-stoihima)"
+    },
+    {
+      "id": "alfavita-555539",
+      "status": "published",
+      "title": "Η χώρα φλέγεται: Από τον «στρατηγό άνεμο» στην ευθύνη της πολιτείας",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2026-08-02",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/555539_i-hora-flegetai-apo-ton-stratigo-anemo-stin-eythyni-tis-politeias",
+      "excerpt": "Μπροστά στις πυρκαγιές και την κλιματική κρίση, το άρθρο ζητά ενσυναίσθηση για τους πληγέντες και ένα πολυετές εθνικό σχέδιο πρόληψης και αποκατάστασης. Ο άνεμος δεν μπορεί να είναι άλλοθι για την πολιτεία.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/555539_i-hora-flegetai-apo-ton-stratigo-anemo-stin-eythyni-tis-politeias)"
+    },
+    {
+      "id": "alfavita-518145",
+      "status": "published",
+      "title": "Στα «αχαρτογράφητα ύδατα» της νέας πολιτικής εποχής",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2026-06-01",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/politiki/518145_sta-ahartografita-ydata-tis-neas-politikis-epohis",
+      "excerpt": "Η χώρα μπαίνει σε νέα πολιτική εποχή: η δυσαρέσκεια απέναντι στην κυβέρνηση δεν έχει ακόμη γίνει πλειοψηφικός εναλλακτικός πόλος. Το άρθρο εξετάζει τις νέες πρωτοβουλίες στον πολιτικό χάρτη.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/politiki/518145_sta-ahartografita-ydata-tis-neas-politikis-epohis)"
+    },
+    {
+      "id": "alfavita-516273",
+      "status": "published",
+      "title": "Όταν η βία μπαίνει στο Πανεπιστήμιο, η πολιτική έχει ήδη ηττηθεί",
+      "category": "Πανεπιστήμιο",
+      "date": "2026-05-14",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/516273_otan-i-bia-mpainei-sto-panepistimio-i-politiki-ehei-idi-ittithei",
+      "excerpt": "Οι επιθέσεις σε πανεπιστήμια δεν είναι πολιτική συμμετοχή· υπονομεύουν το Δημόσιο Πανεπιστήμιο. Το άρθρο ζητά θεσμική και δημοκρατική απάντηση, με στήριξη των ΑΕΙ, καθαρούς κανόνες και ευθύνη όλων.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/516273_otan-i-bia-mpainei-sto-panepistimio-i-politiki-ehei-idi-ittithei)"
+    },
+    {
+      "id": "alfavita-514581",
+      "status": "published",
+      "title": "Η αλήθεια πίσω από το κυβερνητικό αφήγημα της ανάπτυξης",
+      "category": "Ανάπτυξη & Περιφέρεια",
+      "date": "2026-04-27",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/514581_i-alitheia-piso-apo-kybernitiko-afigima-tis-anaptyxis",
+      "excerpt": "Η δημοσιονομική σταθεροποίηση δεν ισοδυναμεί με αναπτυξιακό μετασχηματισμό, όσο η οικονομία στηρίζεται σε ευρωπαϊκούς πόρους και τουρισμό. Το άρθρο προτείνει έμφαση στην παραγωγή, την καταπολέμηση της διαφθοράς και την περιφερειακή ανάπτυξη.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/514581_i-alitheia-piso-apo-kybernitiko-afigima-tis-anaptyxis)"
+    },
+    {
+      "id": "alfavita-509916",
+      "status": "published",
+      "title": "Η ελληνική πολιτική στη σκιά του πολέμου",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2026-03-16",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/politiki/509916_i-elliniki-politiki-sti-skia-toy-polemoy",
+      "excerpt": "Ο διεθνής πόλεμος και η ανάγκη για σταθερότητα αλλάζουν τον τρόπο που η κοινωνία κρίνει την πολιτική. Κυβέρνηση και αντιπολίτευση καλούνται να αποδείξουν την αξιοπιστία τους με αυστηρότερα κριτήρια.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/politiki/509916_i-elliniki-politiki-sti-skia-toy-polemoy)"
+    },
+    {
+      "id": "alfavita-496006",
+      "status": "published",
+      "title": "Κρίση θεσμών και η νέα μορφή πολιτικής αμφισβήτησης",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2025-11-10",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/496006_krisi-thesmon-kai-i-nea-morfi-politikis-amfisbitisis",
+      "excerpt": "Η ελληνική πολιτική περνά βαθιά κρίση νομιμοποίησης, καθώς οι πολίτες χάνουν την εμπιστοσύνη τους σε θεσμούς και κόμματα. Το άρθρο προτείνει μια προοδευτική πρόταση με λογοδοσία, κοινωνική στόχευση και σχέδιο διακυβέρνησης.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/496006_krisi-thesmon-kai-i-nea-morfi-politikis-amfisbitisis)"
+    },
+    {
+      "id": "alfavita-494512",
+      "status": "published",
+      "title": "Το «ΟΧΙ» της δικής μας εποχής",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2025-10-27",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/494512_ohi-tis-dikis-mas-epohis",
+      "excerpt": "Το ΟΧΙ του 1940 ήταν πράξη συλλογικής ευθύνης. Σήμερα, υποστηρίζει το άρθρο, αντιστοιχεί στην αντίσταση απέναντι στην κοινωνική αδικία, τη διαφθορά και τον κυνισμό, με ενεργό πατριωτισμό στην καθημερινότητα.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/494512_ohi-tis-dikis-mas-epohis)"
+    },
+    {
+      "id": "alfavita-487428",
+      "status": "published",
+      "title": "Η φωτογραφία που ξεγύμνωσε την Ευρώπη",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2025-08-20",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/politiki/487428_i-fotografia-poy-xegymnose-tin-eyropi",
+      "excerpt": "Η φωτογραφία από το Οβάλ Γραφείο έδειξε την αδυναμία της Ευρώπης να διαμορφώσει αυτόνομη στάση για την Ουκρανία. Το άρθρο προτείνει στην Ελλάδα να μείνει σταθερά στη Δύση, με πιο δραστήρια εξωτερική πολιτική.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/politiki/487428_i-fotografia-poy-xegymnose-tin-eyropi)"
+    },
+    {
+      "id": "alfavita-484052",
+      "status": "published",
+      "title": "Σύνοδος των Πρυτάνεων: Ώρα για θεσμική αναγνώριση",
+      "category": "Πανεπιστήμιο",
+      "date": "2025-07-15",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/484052_synodos-ton-prytaneon-ora-gia-thesmiki-anagnorisi",
+      "excerpt": "Η Σύνοδος των Πρυτάνεων λειτουργεί άτυπα από το 1987. Το άρθρο προτείνει να θεσμοθετηθεί ως συμβουλευτικό όργανο της πολιτείας, με σταθερό ρόλο και λειτουργική ανεξαρτησία στη χάραξη πολιτικής για την ανώτατη εκπαίδευση.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/484052_synodos-ton-prytaneon-ora-gia-thesmiki-anagnorisi)"
+    },
+    {
+      "id": "alfavita-482764",
+      "status": "published",
+      "title": "Πανελλαδικές εξετάσεις και σκάνδαλο ΟΠΕΚΕΠΕ: Δύο κόσμοι στο ίδιο κράτος με διαφορετικούς κανόνες",
+      "category": "Εκπαίδευση",
+      "date": "2025-07-02",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/482764_panelladikes-exetaseis-kai-skandalo-opekepe-dyo-kosmoi-sto-idio-kratos-me",
+      "excerpt": "Οι πανελλαδικές εξετάσεις λειτουργούν με διαφάνεια και ισοτιμία, ενώ το σκάνδαλο του ΟΠΕΚΕΠΕ αποκαλύπτει αδιαφάνεια και παρεμβάσεις. Αυτή η ασυνέπεια, κατά το άρθρο, υπονομεύει την εμπιστοσύνη στους θεσμούς.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/482764_panelladikes-exetaseis-kai-skandalo-opekepe-dyo-kosmoi-sto-idio-kratos-me)"
+    },
+    {
+      "id": "alfavita-480941",
+      "status": "published",
+      "title": "Ειδικό τιμολόγιο ενέργειας για τα Δημόσια Πανεπιστήμια: Η εμπειρία του «προγράμματος-τιμολογίου ΓΑΙΑ»",
+      "category": "Πανεπιστήμιο",
+      "date": "2025-06-15",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/480941_eidiko-timologio-energeias-gia-ta-dimosia-panepistimia-i-empeiria-toy",
+      "excerpt": "Τα δημόσια πανεπιστήμια σηκώνουν υψηλό ενεργειακό κόστος χωρίς ειδική τιμολόγηση. Το άρθρο προτείνει Ακαδημαϊκό Τιμολόγιο Ενέργειας με πρότυπο το πρόγραμμα ΓΑΙΑ, που για το Πανεπιστήμιο Πατρών θα μείωνε τη δαπάνη ρεύματος κατά περίπου 35%.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/480941_eidiko-timologio-energeias-gia-ta-dimosia-panepistimia-i-empeiria-toy)"
+    },
+    {
+      "id": "alfavita-476733",
+      "status": "published",
+      "title": "Από την φυσική στην συστημική βία: Η αδράνεια του κράτους και η στοχοποίηση του δημόσιου πανεπιστημίου",
+      "category": "Πανεπιστήμιο",
+      "date": "2025-05-04",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/476733_apo-tin-fysiki-stin-systimiki-bia-i-adraneia-toy-kratoys-kai-i-stohopoiisi-toy",
+      "excerpt": "Η βία στα πανεπιστήμια οφείλεται στη θεσμική αδράνεια του κράτους και όχι στο ίδιο το δημόσιο πανεπιστήμιο. Το άρθρο προτείνει μηχανισμό προστασίας, σχέδια πρόληψης και ψυχραιμότερο δημόσιο διάλογο.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/476733_apo-tin-fysiki-stin-systimiki-bia-i-adraneia-toy-kratoys-kai-i-stohopoiisi-toy)"
+    },
+    {
+      "id": "alfavita-476101",
+      "status": "published",
+      "title": "Η ελληνική γλώσσα ως οικουμενική πολιτιστική κληρονομιά: Η θεσμική αναγνώριση της UNESCO",
+      "category": "Επιστημονικό",
+      "date": "2025-04-28",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/epistimi/476101_i-elliniki-glossa-os-oikoymeniki-politistiki-klironomia-i-thesmiki-anagnorisi-tis",
+      "excerpt": "Η αναγνώριση από την UNESCO της Παγκόσμιας Ημέρας Ελληνικής Γλώσσας αναδεικνύει την ελληνική ως κοινό αγαθό της ανθρωπότητας. Το άρθρο ζητά συστηματική γλωσσική πολιτική, με έδρες σπουδών, προγράμματα για τη διασπορά και ψηφιακή τεκμηρίωση.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/epistimi/476101_i-elliniki-glossa-os-oikoymeniki-politistiki-klironomia-i-thesmiki-anagnorisi-tis)"
+    },
+    {
+      "id": "alfavita-475094",
+      "status": "published",
+      "title": "«Πάσχα» ελπίδας και ευθύνης",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2025-04-16",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/kosmos/475094_pasha-elpidas-kai-eythynis",
+      "excerpt": "Το Πάσχα γίνεται αφορμή για σκέψη πάνω στην κοινωνική πρόοδο της χώρας, που μένει ανεκπλήρωτη παρά τις δυνατότητές της. Η πολιτική οφείλει να προλαμβάνει τα αίτια των προβλημάτων και οι πολίτες να συμμετέχουν ενεργά.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/kosmos/475094_pasha-elpidas-kai-eythynis)"
+    },
+    {
+      "id": "alfavita-473800",
+      "status": "published",
+      "title": "Κυβερνοασφάλεια και ψηφιακή ευαλωτότητα στο δημόσιο: Μια αόρατη κρίση",
+      "category": "Τεχνολογία & ΤΝ",
+      "date": "2025-04-02",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/473800_kybernoasfaleia-kai-psifiaki-eyalototita-sto-dimosio-mia-aorati-krisi",
+      "excerpt": "Η κυβερνοασφάλεια στο δημόσιο αντιμετωπίζεται ως τεχνικό ζήτημα, ενώ είναι πολιτικό, λόγω χρόνιας υποχρηματοδότησης και έλλειψης σταθερού προσωπικού. Το άρθρο ζητά δημόσια επένδυση, θεσμική κατοχύρωση και εθνικό συντονισμό.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/473800_kybernoasfaleia-kai-psifiaki-eyalototita-sto-dimosio-mia-aorati-krisi)"
+    },
+    {
+      "id": "alfavita-472152",
+      "status": "published",
+      "title": "Διαγραφή των «αιώνιων» φοιτητών: Αναγκαία μεταρρύθμιση και εξορθολογισμός ή κοινωνική αδικία και αποκλεισμός;",
+      "category": "Πανεπιστήμιο",
+      "date": "2025-03-16",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/ekpaideysi/472152_diagrafi-ton-aionion-foititon/trion-anagkaia-metarrythmisi-kai-exorthologismos-i",
+      "excerpt": "Η διαγραφή των «αιώνιων» φοιτητών αγνοεί τα βαθύτερα αίτια της καθυστέρησης, όπως οι οικονομικές δυσκολίες. Το άρθρο προτείνει έρευνα για τα αίτια, ευέλικτες μορφές φοίτησης, ψυχολογική υποστήριξη και εξατομικευμένη αξιολόγηση.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/ekpaideysi/472152_diagrafi-ton-aionion-foititon/trion-anagkaia-metarrythmisi-kai-exorthologismos-i)"
+    },
+    {
+      "id": "alfavita-471522",
+      "status": "published",
+      "title": "Παραγωγική Αναγέννηση: Η μεγάλη πρόκληση της Ελλάδας",
+      "category": "Ανάπτυξη & Περιφέρεια",
+      "date": "2025-03-09",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/politiki/471522_paragogiki-anagennisi-i-megali-proklisi-tis-elladas",
+      "excerpt": "Η χώρα εξαρτάται από τον τουρισμό, τις υπηρεσίες, τον δανεισμό και τις επιδοτήσεις, ενώ υστερεί σε βιομηχανία, γεωργία και έρευνα. Το άρθρο προτείνει ανασυγκρότηση του παραγωγικού μοντέλου και στήριξη της καινοτομίας για να σταματήσει η διαρροή εγκεφάλων.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/politiki/471522_paragogiki-anagennisi-i-megali-proklisi-tis-elladas)"
+    },
+    {
+      "id": "alfavita-470808",
+      "status": "published",
+      "title": "Τέμπη: 28η Φεβρουαρίου 2025, ως μια στιγμή ιστορίας",
+      "category": "Πολιτική & Κοινωνία",
+      "date": "2025-02-28",
+      "outlet": "alfavita.gr",
+      "url": "https://www.alfavita.gr/koinonia/470808_tempi-28i-febroyarioy-2025-os-mia-stigmi-istorias",
+      "excerpt": "Η τραγωδία των Τεμπών δεν ήταν φυσικό φαινόμενο ούτε τυχαίο ατύχημα, αλλά αποτέλεσμα πολιτικής ανευθυνότητας και θεσμικής αποσάθρωσης. Το άρθρο καλεί την κοινωνία να μην ξεχάσει και να διεκδικήσει δικαιοσύνη.",
+      "body": "Το πλήρες κείμενο δημοσιεύθηκε στο alfavita.gr: [Διαβάστε το άρθρο](https://www.alfavita.gr/koinonia/470808_tempi-28i-febroyarioy-2025-os-mia-stigmi-istorias)"
+    }
+  ]
 }
