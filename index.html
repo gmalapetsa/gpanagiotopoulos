@@ -52,6 +52,7 @@ h1,h2,h3{margin:0;font-family:var(--cond);font-weight:900;text-transform:upperca
 .nav button.lnk:hover::after{transform:scaleX(1)}
 .ico{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);background:transparent}
 .ico:hover{border-color:var(--accent);color:var(--atext)}
+.lang-btn{font-family:var(--cond);font-weight:800;font-size:.85rem;letter-spacing:.04em}
 .pill-btn{border:0;background:var(--accent);color:var(--on-accent);padding:8px 16px;font-family:var(--cond);font-weight:800;font-size:.95rem;text-transform:uppercase;letter-spacing:.06em}
 .pill-btn:hover{background:var(--ink)}
 @media (max-width:760px){.nav button.lnk{display:none}.nav button.lnk.keep{display:block}}
@@ -430,6 +431,93 @@ var BAKED = {"profile":null,"articles":[]};
 
 var CATS = ["Πανεπιστήμιο","Εκπαίδευση","Πολιτική & Κοινωνία","Ανάπτυξη & Περιφέρεια","Τεχνολογία & ΤΝ","Επιστημονικό"];
 
+var PROFILE_EN = {
+ "name": "Georgios Panagiotopoulos",
+ "titleLine": "Professor | Vice-Rector | University of Patras",
+ "tagline": "Education, human resources and public administration. Research on lifelong learning, leadership and digital transformation, backed by thirty years of public service.",
+ "roleAcad": "Professor at the Department of History and Archaeology, University of Patras, in Administration, Development, Education and Lifelong Learning of Human Resources. He teaches on the MSc in Educational Administration and at the Hellenic Open University, and supervises doctoral theses.",
+ "roleInst": "Vice-Rector for Planning, Digital Modernisation and Infrastructure Development of the University of Patras since 2024. Previously Head of the Department of Museology and Chair of the Scientific Supervisory Board of the University's Experimental School.",
+ "rolePublic": "Regional Director of Education for Western Greece (2010-2014), Deputy Prefect and Secretary General of the Prefecture of Ilia, and municipal councillor. He writes regularly on education, the university and regional development.",
+ "bio": "Georgios Panagiotopoulos is Professor at the Department of History and Archaeology of the University of Patras, in Administration, Development, Education and Lifelong Learning of Human Resources, and since 2024 Vice-Rector for Planning, Digital Modernisation and Infrastructure Development.\n\nHe was born in Lechaina, Ilia. He studied Political Science and Public Administration at the National and Kapodistrian University of Athens and Education, with further training in Special Education at the Marasleio Didaskaleio. He holds an MSc in Health Services Management from the Hellenic Open University and a PhD from the University of the Aegean on informal vocational training as a means of fighting social exclusion from the labour market.\n\nHe served in primary education from 1988 to 2014 and was Regional Director of Education for Western Greece (2010-2014). In local government he served as Prefectural Councillor, Deputy Prefect and Secretary General of the Prefecture of Ilia, and chaired the boards of the Lechaina Children's Care Centre and the Pinios-Alfios Land Reclamation Organisation.\n\nIn higher education he taught at the Technological Educational Institutes of Patras and Western Greece, where he became Assistant Professor in 2014, and then at the Department of Museology of the University of Patras, which he headed in 2021-2022. Since 2006 he has been a tutor at the Hellenic Open University.\n\nHis research and writing focus on adult education, the professional development and management of human resources, educational leadership and the challenges of the Fourth Industrial Revolution. He has published more than 45 peer-reviewed journal articles, nine books and dozens of conference papers.",
+ "areas": "Adult education | Lifelong learning, in-service training and adult learning, methodology and active teaching techniques.\nHuman resources | Human resource management and development, job satisfaction, motivation and burnout.\nEducational leadership | School administration, leadership, evaluation and the school as a learning organisation.\nIndustry 4.0 | Digital transformation, artificial intelligence and digital skills in education.\nSkills and employment | Skills, emotional intelligence and employability, active labour-market policies.\nSocial exclusion | Policies and programmes against the exclusion of vulnerable groups from the labour market.\nInternational policy | OECD, UNESCO and European Union policies on education and skills.\nIntercultural education | Super-diversity, inclusion and teachers' professional development in multicultural settings.",
+ "positions": "2024 – present | Vice-Rector for Planning, Digital Modernisation and Infrastructure Development | University of Patras\n2022 – present | Professor, Department of History and Archaeology | University of Patras\n2021 – 2022 | Head of the Department of Museology | University of Patras\n2019 – 2024 | Chair, Scientific Supervisory Board of the Experimental School | University of Patras\n2019 – 2022 | Associate Professor and Deputy Head, Department of Museology | University of Patras\n2019 – 2023 | Municipal Councillor, leader of a council group | Municipality of Andravida-Kyllini\n2014 – 2019 | Assistant Professor | TEI of Western Greece\n2010 – 2014 | Regional Director of Primary and Secondary Education | Western Greece\n2006 – present | Tutor, MA in Education Studies | Hellenic Open University\n2005 – 2006 | Secretary General of the Prefecture | Ilia\n2002 – 2005 | Deputy Prefect | Ilia\n1993 – 2004 | Chair of the Board, Lechaina Children's Care Centre | Ministry of Health and Welfare\n1988 – 2014 | Primary school teacher, Head of the 2nd Primary School of Lechaina (2007-2009) | Ilia",
+ "pubs": "2025 | Book · Παναγιωτόπουλος, Γ. (Επιμ.). (2025). Ηγεσία στην εκπαίδευση: Εξερευνώντας τις προκλήσεις της σχολικής διοίκησης. Αθήνα: Εκδόσεις Γρηγόρης.\n2025 | Article · Karanikola, Z., Panagiotopoulos, G., Giaki, S., & Arvanitis, E. (2025). Intercultural Teacher Education in International Policy Context: Challenges and Opportunities. Education Sciences, 15(10), 1351. | https://doi.org/10.3390/educsci15101351\n2025 | Article · Karanikola, Z., Panagiotopoulos, G. (2025). Identity Negotiation and Conflict Resolution in Contemporary Multicultural Settings: The Contribution of Intercultural Mediators. Genealogy, MDPI, 9(1), 18. | https://doi.org/10.3390/genealogy9010018\n2025 | Article · Zogopoulos, K., & Παναγιωτόπουλος, Γ. (2025). The implementation of digital transformation in schools: challenges in the era of the 4th industrial revolution. European Journal of Education Studies, 12(6), 248-287. | https://doi.org/10.46827/ejes.v12i8.6141\n2025 | Article · Zogopoulos, K., & Παναγιωτόπουλος, Γ. (2025). Educational Leadership's Knowledge of the Fourth Industrial Revolution: Perceptions and Interpretations in the Contemporary School. IOSR Journal of Research & Method in Education (IOSR-JRME), 15(4), 53-65. | https://www.iosrjournals.org/iosr-jrme/papers/Vol-15%20Issue-4/Ser-1/G1504015365.pdf\n2025 | Article · Zogopoulos, K., & Panagiotopoulos, G. (2025). Directors as Ethical Leaders in Digital Education. European Journal of Contemporary Education and E-Learning, 3(4), 103-121. | https://doi.org/10.59324/ejceel.2025.3(4).07\n2025 | Article · Zogopoulos, K., & Panagiotopoulos, G., & Karatzas, A. (2025). Artificial Intelligence In Education: Attitudes, Knowledge And Perspectives. IOSR Journal of Research & Method in Education (IOSR-JRME), 15(1), 53-60. | https://www.iosrjournals.org/iosr-jrme/papers/Vol-15%20Issue-1/Ser-2/F1501025360.pdf\n2024 | Book · Παναγιωτόπουλος, Γ. (Επιμ.). (2024). Ανθρώπινο δυναμικό: Ειδικά ζητήματα και σύγχρονες προσεγγίσεις στην εκπαίδευση. Αθήνα: Εκδόσεις Γρηγόρης.\n2023 | Book · Παναγιωτόπουλος, Γ., Καρανικόλα, Ζ., Ζωγόπουλος, Κ., (2023). Οι δεξιότητες στο σύγχρονο συγκείμενο. Ένας ερευνητικός διάλογος. Αθήνα: Εκδόσεις Γρηγόρης.\n2023 | Article · Karanikola, Z., Panagiotopoulos, G. (2023). Adult education and globally engaged trainers: the case of vocational training institutes. Education Sciences, MDPI, 13(4), 362. | https://doi.org/10.3390/educsci13040362\n2022 | Article · Vrontou, V., Karanikola, Z., Panagiotopoulos, G. (2022). Teachers’ Attitudes towards the International Organizations’ Priorities and Directions for their Professional Competence. Andragogical Studies, 11, 9-26. | https://doi.org/10.5937/AndStud2202009V\n2022 | Article · Καρανικόλα, Ζ., Τάχα Ου., Παναγιωτόπουλος Γ. (2022). Επάρκεια εκπαιδευτικών σχετικά με την εφαρμογή της εξ αποστάσεως εκπαίδευσης στη διάρκεια της πανδημίας. International Journal of Educational Innovation, 4(3), 56-65.\n2021 | Book · Παναγιωτόπουλος, Γ. (2021). 4η Βιομηχανική Επανάσταση: Η πρόκληση διαχείρισης των νέων συνθηκών από τους εκπαιδευτικούς. Αθήνα: Κοινωνικό Πολύκεντρο.\n2021 | Article · Polydorou, V., Karanikola, Z., Panagiotopoulos, G. (2021). The skills of the students and the teachers in the 21st century according to the international discourse. International Journal of Learning and Development, 11(2), 17-31, Macrothink Institute.\n2021 | Article · Αλεξανδροπούλου, Δ., Καρανικόλα, Ζ., Παναγιωτόπουλος, Γ. (2021). Λεκτική - μη λεκτική επικοινωνία εκπαιδευτή - εκπαιδευομένων στην εκπαίδευση ενηλίκων: η περίπτωση των ΙΕΚ. International Journal of Educational Innovation. IJEI, 3(2), 53-64.\n2021 | Article · Παναγιωτόπουλος, Γ. & Κυριακούλη, Κ. (2021). Τα κίνητρα και τα εμπόδια των εργαζομένων στην Τράπεζα Πειραιώς στην Περιφέρεια Πελοποννήσου κατά τη συμμετοχή τους σε ενδοεπιχειρησιακή επιμόρφωση. International Journal of Educational Innovation, 3(1), 117-125.\n2021 | Article · Καρανικόλα, Ζ. Κουτσοπούλου, Χρ. Παναγιωτόπουλος, Γ. (2021). Παράγοντες εργασιακής ικανοποίησης: η περίπτωση του πρώην ΤΕΙ Δυτικής Ελλάδας.» International Journal of Educational Innovation, 3(1), 63-72.\n2020 | Article · Panagiotopoulos, G., & Karanikola Z. (2020). Education 4.0 and teachers: Challenges, risks and benefits. European Scientific Journal, December 2020, 16(34), 108-122. | https://www.researchgate.net/publication/348062341_Education_40_and_Teachers_Challenges_Risks_and_Benefits\n2020 | Article · Παναγιωτόπουλος, Γ., Τσαπλαρή, Η., Καρανικόλα, Ζ. (2020).Ψηφιακές δεξιότητες και επικοινωνία στην ενήλικη μάθηση: μια έρευνα σε φοιτητές και Καθηγητές-Συμβούλους του Ελληνικού Ανοιχτού Πανεπιστημίου. Επιστημονικό Εκπαιδευτικό Περιοδικό, Εκπαιδευτικός Κύκλος, 8(3), 2020.\n2020 | Article · Karanikola, Z. & Panagiotopoulos, G. (2020). Human Resources Development and Those Left Out: Contribution of Universal Policies. European Scientific Journal, 16 (13), 70-79. | https://doi.org/10.19044/esj.2020.v16n13p70\n2019 | Book · Ανδρεαδάκης, N., Καρανικόλα, Z., Κόνσολας, M., Παναγιωτόπουλος, Γ. (Επιμ.) (2019). Ανάπτυξη ανθρώπινου δυναμικού. Επιμόρφωση και διεθνείς πολιτικές. Αθήνα: Εκδόσεις Γρηγόρης.\n2014 | Book · Βεργίδης, Δ., Παναγιωτόπουλος, Γ., & Μωυσίδου, Ε. (Επιμ.). (2014). Η βία στο σχολικό περιβάλλον: Μια διαδρομή στα σχολεία της Δυτικής Ελλάδας. Πάτρα: Πελοπόννησος / Γενική Γραμματεία Έρευνας και Τεχνολογίας - Περιφερειακή Διεύθυνση Εκπαίδευσης Δυτικής Ελλάδας.\n2009 | Book · Κόνσολας, Μ., & Παναγιωτόπουλος, Γ. (Επιμ.). (2009). Ευάλωτες κοινωνικές ομάδες: Μια θεωρητική προσέγγιση ιδεολογικών, κοινωνικών, εκπαιδευτικών ζητημάτων. Αθήνα: Γρηγόρης.\n2007 | Book · Παπαπέτρου, Σ., & Παναγιωτόπουλος, Γ. (2007). Επαγγελματικός προσανατολισμός και συμβουλευτική παρέμβαση στη γυναικεία απασχόληση. Αθήνα: [χ.ε.].\n2004 | Book · Παπαπέτρου, Σ., Παναγιωτόπουλος, Γ., & Κόνσολας, Μ. (Επιμ.). (2004). Ιδεολογικές και εκπαιδευτικές διαστάσεις των προβλημάτων των ευπαθών ομάδων: Διαμόρφωση κοινωνικών στάσεων. Λεχαινά: Κέντρο Περίθαλψης Παίδων.",
+ "teaching": "Human resource management and evaluation in educational organisations | MSc in Educational Administration, University of Patras | 2019 – present\nIn-service training in adult education | MSc in Educational Administration, University of Patras | 2019 – present\nIntroduction to Adult Education (EKP-64) and dissertation supervision | MA in Education Studies, Hellenic Open University | 2006 – present\nUndergraduate courses | Department of History and Archaeology, University of Patras | 2022 – present\nSupervision of four doctoral theses (Industry 4.0, educational leadership, lifelong learning, regional development) | Department of History and Archaeology | 2021 – present\nAdult education methodology (EKE-50) | MA in Adult Education, Hellenic Open University | 2016 – 2017\nHuman resource management, organisational behaviour and leadership, social research methods, communication policy | Undergraduate, TEI of Western Greece | 2014 – 2022\nEducational administration, evaluation and management | MSc, Democritus University of Thrace and NCSR Demokritos | 2017\nRegister of core teaching staff | National Centre for Public Administration and Local Government | 2012 – present",
+ "address": "University of Patras, University Campus, Rio, 265 04 Patras, Greece",
+ "links": "Blog | https://georgiospanagiotopoulos.blogspot.com",
+ "highlightTitle": "Vice-Rector, University of Patras",
+ "highlightText": "For Planning, Digital Modernisation and Infrastructure Development, since September 2024. Strategic planning, digital transformation and development of the University's infrastructure.",
+ "education": " | PhD, University of the Aegean\n | MSc Health Services Management, Hellenic Open University\n | BA Political Science and Public Administration, University of Athens\n | Postgraduate training in Special Education, Marasleio Didaskaleio\n | Rhodes Pedagogical Academy"
+};
+/* ================= Γλώσσα (ΕΛ / EN) ================= */
+var LANG = (function(){ var q=/[?&]lang=(en|el)\b/.exec(location.search); if(q) return q[1]; var s=lsGet('gp-lang'); return s==='en'?'en':'el'; })();
+document.documentElement.setAttribute('lang', LANG==='en'?'en':'el');
+var I18N = {
+ "01 · Προφίλ":"01 · Profile","02 · Έρευνα":"02 · Research","03 · Δημόσιος λόγος":"03 · Public voice","04 · Επικοινωνία":"04 · Contact",
+ "Άρθρα και παρεμβάσεις για το πανεπιστήμιο, την εκπαίδευση, την τεχνολογία και τα κοινά. Περπατήστε στη γκαλερί με το scroll.":"Articles and commentary on the university, education, technology and public affairs, in Greek with English summaries. Walk through the gallery as you scroll.",
+ "Ένας άνθρωπος,":"One person,","τρεις ρόλοι":"three roles",
+ "Έρευνα, διοίκηση και δημόσιος λόγος. Τρεις όψεις του ίδιου έργου, που ενημερώνουν η μία την άλλη.":"Research, administration and public voice. Three sides of the same work, each informing the others.",
+ "Ας":"Let's","μιλήσουμε":"talk","Βιογραφικό":"Curriculum","σημείωμα":"vitae",
+ "Για συνεργασίες, εποπτεία εργασιών, προσκλήσεις σε εκδηλώσεις και δηλώσεις προς τον Τύπο.":"For collaborations, thesis supervision, event invitations and press enquiries.",
+ "Διαδρομή":"Career","Διδασκαλία και εποπτεία":"Teaching and supervision","Επιλεγμένες δημοσιεύσεις":"Selected publications",
+ "Ερευνητικοί":"Research","άξονες":"areas","Ερευνητικό έργο":"Research","Θέση":"Position","Τα άρθρα":"Articles",
+ "Τα πεδία γύρω από τα οποία περιστρέφεται το έργο, όπως φαίνονται και στη σφαίρα της πρώτης σελίδας.":"The fields his work revolves around, also shown on the sphere on the home page.",
+ "Το":"The","βήμα":"rostrum","Τρία πεδία":"Three fields",
+ "Παλαιότερο →":"Older →","← Νεότερο":"← Newer","Πρωτότυπο ↗":"Original ↗","Σύνδεσμος ↗":"Link ↗","Αντιγραφή συνδέσμου":"Copy link",
+ "← Όλα τα άρθρα":"← All articles","Το άρθρο δεν βρέθηκε":"Article not found","Ο σύνδεσμος μπορεί να είναι παλιός ή το άρθρο να έχει αποσυρθεί.":"The link may be outdated or the article withdrawn.",
+ "Δεν υπάρχουν ακόμη άρθρα σε αυτή την κατηγορία.":"No articles in this category yet.","Διεύθυνση":"Address","Στο διαδίκτυο":"Online","Δεν βρέθηκαν άρθρα.":"No articles found.",
+ "Άρθρα":"Articles","Έρευνα και διδασκαλία":"Research and teaching","Έρευνα":"Research","Όλα":"All","Ακαδημαϊκός":"Academic","Αντιγράφηκε":"Copied",
+ "Αντιπρύτανης":"Vice-Rector","Αρθρογραφία και παρεμβάσεις":"Articles and commentary","Αρχική":"Home","Γκαλερί 3D":"3D gallery","Δημοσιεύσεις":"Publications",
+ "Δημόσιος λόγος":"Public voice","Διδασκαλία":"Teaching","Διοίκηση του Ιδρύματος":"University leadership","Εκπαίδευση":"Education","Επικοινωνία":"Contact",
+ "Εποπτεία":"Supervision","Ομιλίες":"Talks","Πανεπιστήμιο Πατρών":"University of Patras","Πολιτική":"Politics","Προβολή λίστας":"List view","Προβολή γκαλερί":"Gallery view",
+ "Προφίλ":"Profile","Στρατηγική":"Strategy","Συνεντεύξεις":"Interviews","Συνεργασίες":"Collaborations","Συνεχίστε να κάνετε scroll ↓":"Keep scrolling ↓","Τεχνολογία":"Technology",
+ "Πανεπιστήμιο":"University","Πολιτική & Κοινωνία":"Politics & Society","Ανάπτυξη & Περιφέρεια":"Development & Regions","Τεχνολογία & ΤΝ":"Technology & AI","Επιστημονικό":"Scholarship",
+ "Θεσμοί":"Institutions","Γνώση":"Knowledge","Κοινωνία":"Society","Διακυβέρνηση":"Governance",
+ "Αναζήτηση στα άρθρα…":"Search articles…","Αναζήτηση άρθρων":"Search articles","Αλλαγή θέματος":"Change theme","Αρχική σελίδα":"Home page","Κύρια πλοήγηση":"Main navigation",
+ "Νέα και τελευταία άρθρα":"News and latest articles","Φίλτρο κατηγορίας":"Category filter","Άλλα άρθρα":"More articles",
+ "Τρισδιάστατο δίκτυο ερευνητικών αξόνων σε περιστροφή":"Rotating 3D network of research areas"
+};
+var I18N_RX = [
+ [/^(\d+) λεπτά ανάγνωσης$/,"$1 min read"],[/^Διαβάστε · (\d+) λεπτά →$/,"Read · $1 min →"],[/^(\d+) λεπτά →$/,"$1 min →"],
+ [/^Δημοσιεύθηκε στο: (.*)$/,"Published in: $1"],[/^Νέο άρθρο: (.*)$/,"New article: $1"],[/^Φωτογραφία: (.*)$/,"Photo: $1"]
+];
+function tr(t){
+  var k=t.trim(); if(!k) return null;
+  if(Object.prototype.hasOwnProperty.call(I18N,k)) return t.replace(k,I18N[k]);
+  for(var i=0;i<I18N_RX.length;i++){ if(I18N_RX[i][0].test(k)) return t.replace(k,k.replace(I18N_RX[i][0],I18N_RX[i][1])); }
+  var m=/^(.*? · )(.+)$/.exec(k); if(m && Object.prototype.hasOwnProperty.call(I18N,m[2])) return t.replace(k,m[1]+I18N[m[2]]);
+  return null;
+}
+function translateNode(root){
+  if(LANG!=='en'||!root) return;
+  if(root.nodeType===3){ if(root.parentNode && root.parentNode.closest && root.parentNode.closest('#admin-root,textarea,script,style')) return; var n=tr(root.nodeValue); if(n!==null && n!==root.nodeValue) root.nodeValue=n; return; }
+  if(root.nodeType!==1 || root.closest('#admin-root')) return;
+  ['aria-label','placeholder','title','alt'].forEach(function(a){ if(root.hasAttribute(a)){ var n=tr(root.getAttribute(a)); if(n!==null) root.setAttribute(a,n) } });
+  var w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT|NodeFilter.SHOW_ELEMENT,null), x;
+  while((x=w.nextNode())) translateNode1(x);
+}
+function translateNode1(x){
+  if(x.nodeType===3){ var p=x.parentNode; if(p && p.closest && p.closest('#admin-root,textarea,script,style')) return; var n=tr(x.nodeValue); if(n!==null && n!==x.nodeValue) x.nodeValue=n; return; }
+  if(x.closest('#admin-root')) return;
+  ['aria-label','placeholder','title','alt'].forEach(function(a){ if(x.hasAttribute(a)){ var n=tr(x.getAttribute(a)); if(n!==null) x.setAttribute(a,n) } });
+}
+function enArt(a){
+  if(!a) return a;
+  var b=Object.assign({},a);
+  if(a.title_en) b.title=a.title_en;
+  if(a.excerpt_en) b.excerpt=a.excerpt_en;
+  if(a.body_en) b.body=a.body_en; else if(a.excerpt_en) b.body=a.excerpt_en+(a.url?"\n\nOriginal article in Greek: [read it here]("+a.url+")":"");
+  return b;
+}
+if(LANG==='en' && window.MutationObserver){
+  new MutationObserver(function(ms){ ms.forEach(function(m){
+    if(m.type==='characterData') translateNode1(m.target);
+    else if(m.type==='attributes') translateNode1(m.target);
+    else m.addedNodes.forEach(function(n){ translateNode(n) });
+  }) }).observe(document.documentElement,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['aria-label','placeholder','title','alt']});
+}
+
+
 /* ================= Βοηθητικά ================= */
 function $(s,r){return (r||document).querySelector(s)}
 function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))}
@@ -453,7 +541,7 @@ function md(src){
 }
 function fmtDate(d){
   var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(d||''); if(!m) return '';
-  try{return new Intl.DateTimeFormat('el-GR',{day:'numeric',month:'long',year:'numeric'}).format(new Date(+m[1],+m[2]-1,+m[3]))}catch(e){return d}
+  try{return new Intl.DateTimeFormat(LANG==='en'?'en-GB':'el-GR',{day:'numeric',month:'long',year:'numeric'}).format(new Date(+m[1],+m[2]-1,+m[3]))}catch(e){return d}
 }
 function readMin(t){var w=String(t||'').trim().split(/\s+/).length;return Math.max(1,Math.round(w/190))}
 function todayISO(){var d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
@@ -467,12 +555,13 @@ function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
 
 /* ================= Κατάσταση ================= */
 var profile = Object.assign({},DEFAULT_PROFILE,BAKED.profile||{});
+if(LANG==='en') profile=Object.assign({},profile,PROFILE_EN);
 var dbArticles = null;      // null = δεν υπάρχει βάση
 var dbApi = null, isAdmin = false;
 var activeCat = 'Όλα';
 var homeScroll = 0;
 
-function realArticles(){ return dbArticles!==null ? dbArticles : (BAKED.articles||[]); }
+function realArticles(){ var r = dbArticles!==null ? dbArticles : (BAKED.articles||[]); return (LANG==='en' && !isAdmin) ? r.map(enArt) : r; }
 function listArticles(){
   var real = realArticles();
   var base = real.length ? real : SAMPLES;
@@ -493,6 +582,7 @@ function renderNav(){
   items.push(['articles','Άρθρα'],['contact','Επικοινωνία']);
   var h=items.map(function(i){return '<button class="lnk'+(i[0]==='articles'?' keep':'')+'" data-go="'+i[0]+'">'+i[1]+'</button>'}).join('');
   h+='<button class="ico" id="search-btn" aria-label="Αναζήτηση άρθρων"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>';
+  h+='<button class="ico lang-btn" id="lang-btn" aria-label="'+(LANG==='en'?'Ελληνικά':'English')+'">'+(LANG==='en'?'ΕΛ':'EN')+'</button>';
   h+='<button class="ico" id="theme-btn" aria-label="Αλλαγή θέματος"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>';
   if(isAdmin) h+='<button class="pill-btn" id="admin-btn">Διαχείριση</button>';
   $('#nav').innerHTML=h;
@@ -762,6 +852,7 @@ document.addEventListener('click',function(e){
   var ch=e.target.closest('[data-cat]'); if(ch){ activeCat=ch.getAttribute('data-cat'); renderArticles(); return }
   var pt=e.target.closest('[data-p]'); if(pt){ setPrism(+pt.getAttribute('data-p')); return }
   if(e.target.closest('#search-btn')){ openSearch(); return }
+  if(e.target.closest('#lang-btn')){ var nl=LANG==='en'?'el':'en'; lsSet('gp-lang',nl); location.href=location.pathname+location.search.replace(/[?&]lang=(en|el)\b/,'')+location.hash; return }
   if(e.target.closest('#theme-btn')){ toggleTheme(); return }
   if(e.target.closest('#admin-btn')){ openAdmin(); return }
   if(e.target.closest('[data-copy]')){
@@ -995,6 +1086,8 @@ function articleForm(a){
   '<div class="two-f"><div class="fld"><label for="f-cat">Κατηγορία</label><input id="f-cat" list="cats" value="'+esc(a.category)+'" maxlength="60"><datalist id="cats">'+opts+'</datalist></div>'+
   '<div class="fld"><label for="f-date">Ημερομηνία</label><input id="f-date" type="date" value="'+esc(a.date)+'"></div></div>'+
   '<div class="fld"><label for="f-excerpt">Περίληψη</label><textarea id="f-excerpt" rows="3" maxlength="400">'+esc(a.excerpt)+'</textarea><small>Εμφανίζεται στην κάρτα και ως υπότιτλος του άρθρου.</small></div>'+
+  '<div class="fld"><label for="f-title-en">Τίτλος στα αγγλικά (προαιρετικό)</label><input id="f-title-en" value="'+esc(a.title_en)+'" maxlength="200"></div>'+
+  '<div class="fld"><label for="f-excerpt-en">Αγγλική περίληψη (προαιρετικό)</label><textarea id="f-excerpt-en" rows="3" maxlength="600">'+esc(a.excerpt_en)+'</textarea><small>Εμφανίζεται όταν ο επισκέπτης διαλέξει EN.</small></div>'+
   '<div class="fld"><label for="f-body">Κείμενο</label><textarea id="f-body" class="big">'+esc(a.body)+'</textarea><small>Κενή γραμμή για νέα παράγραφο. ## Υπότιτλος · **έντονα** · *πλάγια* · > παράθεμα · - λίστα · [κείμενο](https://διεύθυνση)</small></div>'+
   '<div class="two-f"><div class="fld"><label for="f-outlet">Μέσο δημοσίευσης (προαιρετικό)</label><input id="f-outlet" value="'+esc(a.outlet)+'" maxlength="120"></div>'+
   '<div class="fld"><label for="f-url">Σύνδεσμος πρωτοτύπου (https://…)</label><input id="f-url" value="'+esc(a.url)+'" maxlength="500"></div></div>'+
@@ -1058,7 +1151,7 @@ function saveArticle(){
   var t=val('f-title').trim(), b=val('f-body').trim();
   if(!t||!b){toast('Συμπληρώστε τίτλο και κείμενο');return}
   var u=val('f-url').trim(); if(u && !isHttps(u)){toast('Ο σύνδεσμος πρέπει να ξεκινά με https://');return}
-  var out={id:a.id,title:t,category:val('f-cat').trim()||'Γενικά',date:val('f-date')||todayISO(),excerpt:val('f-excerpt').trim(),body:b,outlet:val('f-outlet').trim(),url:u,status:val('f-status')==='draft'?'draft':'published'};
+  var out={id:a.id,title:t,category:val('f-cat').trim()||'Γενικά',date:val('f-date')||todayISO(),excerpt:val('f-excerpt').trim(),title_en:val('f-title-en').trim(),excerpt_en:val('f-excerpt-en').trim(),body:b,outlet:val('f-outlet').trim(),url:u,status:val('f-status')==='draft'?'draft':'published'};
   if(!dbApi){toast('Η αποθήκευση δεν είναι διαθέσιμη εδώ');return}
   Promise.resolve(dbApi.doc('articles/'+out.id).set(out)).then(function(){
     var cur=(dbArticles||[]).filter(function(x){return x.id!==out.id}); cur.push(out); dbArticles=cur;
@@ -1119,12 +1212,13 @@ async function connect(){
     if(src.profile && src.profile.name){ profile=Object.assign({},DEFAULT_PROFILE,src.profile); localProfile=src.profile; }
     dbArticles = Array.isArray(src.articles) ? src.articles.filter(function(x){return x&&x.id&&x.title}) : [];
   }
+  if(LANG==='en') profile=Object.assign({},profile,PROFILE_EN);
   if(isAdmin){ dbApi=makeLocalApi(); if(dbArticles===null) dbArticles=[]; }
   renderAll(); route();
 }
 
 /* ================= Εκκίνηση ================= */
-renderAll();
+renderAll(); translateNode(document.body);
 netInit();
 startPrism();
 route();
