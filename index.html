@@ -57,7 +57,7 @@ h1,h2,h3{margin:0;font-family:var(--cond);font-weight:900;text-transform:upperca
 @media (max-width:760px){.nav button.lnk{display:none}.nav button.lnk.keep{display:block}}
 
 /* ---------- Αρχική ---------- */
-.hero{position:relative;padding:64px 0 clamp(36px,5vw,64px);overflow:hidden}
+.hero{position:relative;padding:60px 0 0;overflow:hidden}
 .stage{position:absolute;right:max(-5vw,calc((100vw - 1480px)/2 - 50px));top:36px;width:min(54vw,660px);aspect-ratio:1;z-index:0;opacity:.85}
 .stage canvas{width:100%;height:100%;display:block}
 .hero-in{position:relative;z-index:1}
@@ -69,12 +69,12 @@ h1,h2,h3{margin:0;font-family:var(--cond);font-weight:900;text-transform:upperca
 .name .ln{display:block;white-space:nowrap}
 .name.lit{position:absolute;left:0;top:0;right:0;color:var(--ink);pointer-events:none;-webkit-mask-image:radial-gradient(circle clamp(150px,22vw,340px) at var(--mx) var(--my),#000 0,rgba(0,0,0,.55) 45%,transparent 100%);mask-image:radial-gradient(circle clamp(150px,22vw,340px) at var(--mx) var(--my),#000 0,rgba(0,0,0,.55) 45%,transparent 100%)}
 .name.lit .ln:last-child{color:var(--accent)}
-.hrow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 320px;gap:clamp(24px,3.5vw,56px);margin-top:clamp(28px,4vw,52px);align-items:start}
-.lede{font-family:var(--display);font-style:italic;font-weight:300;font-size:clamp(1.3rem,2.2vw,1.9rem);line-height:1.3;margin:0;max-width:30ch}
-.pills{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0}
+.hrow{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr) 260px;gap:clamp(24px,3.5vw,56px);margin-top:clamp(18px,2.4vw,34px);align-items:start}
+.lede{font-family:var(--display);font-style:italic;font-weight:300;font-size:clamp(1.15rem,1.7vw,1.5rem);line-height:1.3;margin:0;max-width:32ch}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
 .pill{border:1px solid var(--line);background:transparent;padding:5px 13px;font-family:var(--mono);font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .pill:hover{border-color:var(--accent);color:var(--atext)}
-.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 26px;border:2px solid var(--accent);background:var(--accent);color:var(--on-accent);font-family:var(--cond);font-weight:800;font-size:1.1rem;text-transform:uppercase;letter-spacing:.06em;text-decoration:none}
 .btn:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
@@ -83,11 +83,11 @@ h1,h2,h3{margin:0;font-family:var(--cond);font-weight:900;text-transform:upperca
 .callout .c-k{color:var(--atext)}
 .callout h2{font-size:clamp(1.8rem,3vw,2.6rem);margin:8px 0 10px}
 .callout p{margin:0;color:var(--muted)}
-.pcard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:18px;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;perspective:900px;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
+.pcard{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);padding:12px 12px 10px;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;perspective:900px;box-shadow:0 30px 50px -30px rgba(0,0,0,.7)}
 .avatar{width:100%;aspect-ratio:1/1;object-fit:cover;display:grid;place-items:center;font-family:var(--cond);font-weight:900;font-size:6rem;background:var(--bg2);color:var(--accent);-webkit-text-stroke:0;filter:grayscale(1) contrast(1.08);margin-bottom:16px}
 div.avatar{filter:none}
-img.avatar{aspect-ratio:4/5;object-position:center top;margin-bottom:12px}
-.pcard .only{margin:0;font-family:var(--cond);font-weight:800;font-size:1.02rem;text-transform:uppercase;letter-spacing:.03em;text-align:center;white-space:nowrap}
+img.avatar{aspect-ratio:4/5;object-position:center top;margin-bottom:8px}
+.pcard .only{margin:0;font-family:var(--cond);font-weight:800;font-size:.92rem;text-transform:uppercase;letter-spacing:.03em;text-align:center;white-space:nowrap}
 .pcard h2{font-size:1.7rem;line-height:1}
 .pcard .role{margin:8px 0 0;font-weight:600}
 .pcard .inst{color:var(--muted);font-size:.9rem}
@@ -99,11 +99,11 @@ img.avatar{aspect-ratio:4/5;object-position:center top;margin-bottom:12px}
 @media (max-width:700px){.hrow{grid-template-columns:1fr}.stage{width:120vw;right:-40vw;opacity:.5}}
 
 /* Ζώνη ειδήσεων */
-.ticker{position:relative;z-index:2;margin-top:clamp(18px,2.6vw,34px);background:var(--accent);color:var(--on-accent);overflow:hidden;border-block:1px solid var(--bg)}
+.ticker{position:relative;z-index:2;margin-top:clamp(18px,2.2vw,30px);background:var(--accent);color:var(--on-accent);overflow:hidden;border-block:1px solid var(--bg)}
 .ticker .track{display:flex;width:max-content;animation:tick 55s linear infinite}
 .ticker:hover .track{animation-play-state:paused}
-.ticker a,.ticker span.t{display:inline-flex;align-items:center;gap:22px;padding:11px 22px 11px 0;white-space:nowrap;font-family:var(--cond);font-weight:800;font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;text-decoration:none}
-.ticker a::after,.ticker span.t::after{content:"";width:9px;height:9px;background:var(--on-accent);transform:rotate(45deg)}
+.ticker a,.ticker span.t{display:inline-flex;align-items:center;gap:22px;padding:5px 22px 5px 0;white-space:nowrap;font-family:var(--cond);font-weight:800;font-size:.95rem;text-transform:uppercase;letter-spacing:.03em;text-decoration:none}
+.ticker a::after,.ticker span.t::after{content:"";width:7px;height:7px;background:var(--on-accent);transform:rotate(45deg)}
 .ticker a:hover{text-decoration:underline}
 @keyframes tick{to{transform:translateX(-50%)}}
 
@@ -304,9 +304,6 @@ footer{padding:26px var(--gut);display:flex;flex-wrap:wrap;justify-content:space
     <div class="wrap hero-in">
       <div class="eyebrow mono" id="eyebrow"></div>
       <div class="name-wrap" id="namewrap"><h1 class="name" id="name"></h1><div class="name lit" id="name-lit" aria-hidden="true"></div></div>
-    </div>
-    <div class="ticker" id="ticker" aria-label="Νέα και τελευταία άρθρα" hidden><div class="track" id="track"></div></div>
-    <div class="wrap hero-in">
       <div class="hrow">
         <div class="h-a">
           <p class="lede" id="tagline"></p>
@@ -320,6 +317,7 @@ footer{padding:26px var(--gut);display:flex;flex-wrap:wrap;justify-content:space
         <aside class="h-c" aria-label="Προφίλ"><div class="pcard" id="pcard"></div></aside>
       </div>
     </div>
+    <div class="ticker" id="ticker" aria-label="Νέα και τελευταία άρθρα" hidden><div class="track" id="track"></div></div>
   </section>
 
   <section class="blk prism-sec" id="roles">
