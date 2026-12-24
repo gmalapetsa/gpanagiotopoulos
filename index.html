@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="el">
+<html lang="el" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -8,6 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@300..800&family=Fira+Sans+Extra+Condensed:wght@500;700;800;900&family=JetBrains+Mono:wght@400;500&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Serif+Display:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
+<script>/* Ανοίγει πάντα ανοιχτόχρωμη. Η επιλογή του επισκέπτη κρατάει μόνο όσο μένει ανοιχτή η καρτέλα. */
+try{if(sessionStorage.getItem('gp-theme')==='dark')document.documentElement.setAttribute('data-theme','dark')}catch(e){}</script>
 <style>
 /* Το Βήμα — μαύρη σκηνή, μία φωτεινή απόχρωση (κόκκινο-πορτοκαλί), τυπογραφία αφίσας.
    Η τόλμη: προβολέας πάνω στο όνομα και διάδρομος-γκαλερί 3D για τα άρθρα. Όλα τα άλλα μένουν σκληρά και ήσυχα. */
@@ -259,7 +261,10 @@ footer{padding:26px var(--gut);display:flex;flex-wrap:wrap;justify-content:space
 .fld textarea.big{min-height:300px;font-family:var(--read)}
 .two-f{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media (max-width:520px){.two-f{grid-template-columns:1fr}}
-.dfoot{display:flex;gap:10px;padding:14px 22px;border-top:1px solid var(--line);background:var(--bg2)}
+.dfoot{display:flex;flex-wrap:wrap;gap:10px;padding:14px 22px;border-top:1px solid var(--line);background:var(--bg2)}
+.linkish{background:none;border:0;padding:0;text-decoration:underline;color:var(--atext);font-weight:600}
+.steps{margin:0;padding-left:1.3em;display:grid;gap:8px;font-size:.95rem}
+.dfoot .btn:disabled{opacity:.55;cursor:wait}
 .note{background:var(--bg2);border:1px dashed var(--line);padding:10px 14px;font-size:.88rem;color:var(--muted)}
 .owner-hint{border:1.5px dashed var(--hot);padding:18px 20px;color:var(--muted);font-size:.95rem}
 .sample-bar{background:var(--hot);color:#fff;text-align:center;padding:8px var(--gut);font-size:.86rem;position:relative;z-index:49;margin-top:60px}
@@ -450,7 +455,7 @@ var PROFILE_EN = {
  "education": " | PhD, University of the Aegean\n | MSc Health Services Management, Hellenic Open University\n | BA Political Science and Public Administration, University of Athens\n | Postgraduate training in Special Education, Marasleio Didaskaleio\n | Rhodes Pedagogical Academy"
 };
 /* ================= Γλώσσα (ΕΛ / EN) ================= */
-var LANG = (function(){ var q=/[?&]lang=(en|el)\b/.exec(location.search); if(q) return q[1]; var s=lsGet('gp-lang'); return s==='en'?'en':'el'; })();
+var LANG = (function(){ if(/[?&]admin(\b|=|&|$)/.test(location.search)) return 'el'; /* η διαχείριση γράφει τα ελληνικά κείμενα */ var q=/[?&]lang=(en|el)\b/.exec(location.search); if(q) return q[1]; var s=lsGet('gp-lang'); return s==='en'?'en':'el'; })();
 document.documentElement.setAttribute('lang', LANG==='en'?'en':'el');
 var I18N = {
  "01 · Προφίλ":"01 · Profile","02 · Έρευνα":"02 · Research","03 · Δημόσιος λόγος":"03 · Public voice","04 · Επικοινωνία":"04 · Contact",
@@ -548,7 +553,7 @@ function todayISO(){var d=new Date();return d.getFullYear()+'-'+String(d.getMont
 function newId(){return Date.now().toString(36)+Math.floor(Math.random()*1296).toString(36)}
 function toast(msg){
   var r=$('#toast-root'); r.innerHTML=''; var t=document.createElement('div'); t.className='toast'; t.setAttribute('role','status'); t.textContent=msg; r.appendChild(t);
-  setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t)},2800);
+  setTimeout(function(){if(t.parentNode)t.parentNode.removeChild(t)},Math.max(2800,msg.length*75));
 }
 function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
@@ -582,7 +587,7 @@ function renderNav(){
   items.push(['articles','Άρθρα'],['contact','Επικοινωνία']);
   var h=items.map(function(i){return '<button class="lnk'+(i[0]==='articles'?' keep':'')+'" data-go="'+i[0]+'">'+i[1]+'</button>'}).join('');
   h+='<button class="ico" id="search-btn" aria-label="Αναζήτηση άρθρων"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3.5 3.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></button>';
-  h+='<button class="ico lang-btn" id="lang-btn" aria-label="'+(LANG==='en'?'Ελληνικά':'English')+'">'+(LANG==='en'?'ΕΛ':'EN')+'</button>';
+  if(!isAdmin) h+='<button class="ico lang-btn" id="lang-btn" aria-label="'+(LANG==='en'?'Ελληνικά':'English')+'">'+(LANG==='en'?'ΕΛ':'EN')+'</button>';
   h+='<button class="ico" id="theme-btn" aria-label="Αλλαγή θέματος"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.8a6.2 6.2 0 0 1 0 12.4z" fill="currentColor"/></svg></button>';
   if(isAdmin) h+='<button class="pill-btn" id="admin-btn">Διαχείριση</button>';
   $('#nav').innerHTML=h;
@@ -925,9 +930,8 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape' && $('#s-in
 function toggleTheme(){
   var root=document.documentElement; var cur=root.getAttribute('data-theme');
   var dark = cur? cur==='dark' : true;
-  var next=dark?'light':'dark'; root.setAttribute('data-theme',next); lsSet('gp-theme',next); netColors();
+  var next=dark?'light':'dark'; root.setAttribute('data-theme',next); try{sessionStorage.setItem('gp-theme',next)}catch(e){} netColors();
 }
-(function(){var s=lsGet('gp-theme'); if(s==='dark'||s==='light') document.documentElement.setAttribute('data-theme',s)})();
 if(window.matchMedia) try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){netColors()})}catch(e){}
 
 /* ================= Τρισδιάστατη σφαίρα ================= */
@@ -1058,25 +1062,42 @@ document.addEventListener('keydown',function(e){ if(e.key==='Escape' && $('#draw
 
 function drawAdmin(){
   var d=$('#drawer'); if(!d) return;
-  var head='<div class="dh"><h2>Διαχείριση</h2><div style="display:flex;gap:8px"><button class="sm" id="d-export" style="border-color:var(--accent);color:var(--atext)">Λήψη data.json</button><button class="sm" id="d-close">Κλείσιμο</button></div></div>'+
-    '<div class="dtabs" role="tablist"><button role="tab" data-at="articles" aria-selected="'+(adminTab==='articles')+'">Άρθρα</button><button role="tab" data-at="profile" aria-selected="'+(adminTab==='profile')+'">Προφίλ και κείμενα</button></div>';
+  var head='<div class="dh"><h2>Διαχείριση</h2><div style="display:flex;gap:8px"><button class="sm" id="d-close">Κλείσιμο</button></div></div>'+
+    '<div class="dtabs" role="tablist"><button role="tab" data-at="articles" aria-selected="'+(adminTab==='articles')+'">Άρθρα</button><button role="tab" data-at="profile" aria-selected="'+(adminTab==='profile')+'">Προφίλ και κείμενα</button><button role="tab" data-at="connect" aria-selected="'+(adminTab==='connect')+'">Σύνδεση</button></div>';
   var body='';
-  body+='<div class="note">Οι αλλαγές σώζονται προσωρινά σε αυτόν τον browser. Για να εμφανιστούν στον ιστότοπο, πατήστε «Λήψη data.json» και ανεβάστε το αρχείο στο GitHub, αντικαθιστώντας το παλιό.</div>';
-  if(adminTab==='articles') body+=editing? articleForm(editing) : articleList();
+  if(adminTab!=='connect' && !editing) body+= ghToken()
+    ? '<div class="note">Γράψτε το άρθρο και πατήστε «Δημοσίευση». Εμφανίζεται στον ιστότοπο σε 1-2 λεπτά. Με την «Αποθήκευση» μένει μόνο σε αυτόν τον browser.</div>'
+    : '<div class="note">Για να δημοσιεύετε με ένα κουμπί, κάντε πρώτα τη <button class="linkish" data-at="connect">σύνδεση</button>. Γίνεται μία φορά σε κάθε υπολογιστή.</div>';
+  if(adminTab==='connect') body+=connectForm();
+  else if(adminTab==='articles') body+=editing? articleForm(editing) : articleList();
   else body+=profileForm();
   d.innerHTML=head+'<div class="dbody" id="dbody">'+body+'</div>'+foot();
   bindAdmin();
 }
 function foot(){
-  if(adminTab==='articles' && !editing) return '<div class="dfoot"><button class="btn" id="a-new" style="padding:9px 20px">+ Νέο άρθρο</button></div>';
-  if(adminTab==='articles' && editing) return '<div class="dfoot"><button class="btn" id="a-save" style="padding:9px 20px">Αποθήκευση</button><button class="btn ghost" id="a-cancel" style="padding:9px 20px">Ακύρωση</button></div>';
-  return '<div class="dfoot"><button class="btn" id="p-save" style="padding:9px 20px">Αποθήκευση</button><button class="btn ghost" id="p-reset" style="padding:9px 20px">Επαναφορά προεπιλογών</button></div>';
+  function b(id,label,ghost){return '<button class="btn'+(ghost?' ghost':'')+'" id="'+id+'" style="padding:9px 20px">'+label+'</button>'}
+  var n=pendingCount(), h;
+  if(adminTab==='connect') h = ghToken()? b('t-off','Αποσύνδεση',true) : b('t-on','Σύνδεση');
+  else if(adminTab==='articles' && editing) h=b('a-pub','Δημοσίευση')+b('a-save','Αποθήκευση',true)+b('a-cancel','Ακύρωση',true);
+  else if(adminTab==='articles') h=b('a-new','+ Νέο άρθρο',n>0)+(n?b('d-pub','Δημοσίευση αλλαγών ('+n+')'):'');
+  else h=b('p-pub','Δημοσίευση')+b('p-save','Αποθήκευση',true)+b('p-reset','Επαναφορά προεπιλογών',true);
+  return '<div class="dfoot">'+h+'</div>';
+}
+function connectForm(){
+  var exp='<div class="fld"><small>Εναλλακτικά, χωρίς σύνδεση: κατεβάστε το αρχείο με τις αλλαγές και ανεβάστε το στο GitHub στη θέση του παλιού.</small><div><button class="sm" id="d-export">Λήψη data.json</button></div></div>';
+  if(ghToken()) return '<div class="note"><strong>Αυτός ο browser είναι συνδεδεμένος.</strong> Το κουμπί «Δημοσίευση» είναι έτοιμο. Αν ο υπολογιστής είναι κοινόχρηστος, πατήστε «Αποσύνδεση» όταν τελειώσετε.</div>'+exp;
+  return '<ol class="steps">'+
+    '<li>Συνδεθείτε στο GitHub με τον λογαριασμό <b>'+GH.owner+'</b> και ανοίξτε τη <a href="'+GH.newToken+'" target="_blank" rel="noopener noreferrer">σελίδα δημιουργίας κλειδιού ↗</a>.</li>'+
+    '<li>Στο <b>Repository access</b> διαλέξτε <b>Only select repositories</b> και μετά <b>'+GH.repo+'</b>.</li>'+
+    '<li>Στα <b>Permissions</b> ελέγξτε ότι το <b>Contents</b> είναι <b>Read and write</b>.</li>'+
+    '<li>Πατήστε <b>Generate token</b>, αντιγράψτε το κλειδί και επικολλήστε το εδώ.</li></ol>'+
+    '<div class="fld"><label for="t-key">Κλειδί δημοσίευσης</label><input id="t-key" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…"><small>Σώζεται μόνο σε αυτόν τον browser. Όποιος το έχει μπορεί να αλλάξει τον ιστότοπο, γι’ αυτό μην το στέλνετε σε κανέναν και μην το βάζετε σε κοινόχρηστο υπολογιστή.</small></div>'+exp;
 }
 function articleList(){
   var real=realArticles().slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date))});
   if(!real.length) return '<div class="empty">Δεν υπάρχουν ακόμη δικά σας άρθρα. Πατήστε «Νέο άρθρο» για να δημοσιεύσετε το πρώτο.</div>';
   return '<div>'+real.map(function(a){
-    return '<div class="row"><div class="t"><strong>'+esc(a.title)+'</strong><span>'+esc(fmtDate(a.date))+' · '+esc(a.category)+' · '+(a.status==='draft'?'Πρόχειρο':'Δημοσιευμένο')+'</span></div>'+
+    return '<div class="row"><div class="t"><strong>'+esc(a.title)+'</strong><span>'+esc(fmtDate(a.date))+' · '+esc(a.category)+' · '+stateLabel(a)+'</span></div>'+
       '<button class="sm" data-edit="'+esc(a.id)+'">Επεξεργασία</button><button class="sm danger" data-del="'+esc(a.id)+'">Διαγραφή</button></div>';
   }).join('')+'</div>';
 }
@@ -1119,7 +1140,13 @@ function val(id){var e=$('#'+id); return e?e.value:''}
 function bindAdmin(){
   var d=$('#drawer');
   $('#d-close').onclick=closeAdmin;
-  $('#d-export').onclick=exportData;
+  var ex=$('#d-export'); if(ex) ex.onclick=exportData;
+  var t1=$('#t-on'); if(t1) t1.onclick=connectToken;
+  var tk=$('#t-key'); if(tk) tk.onkeydown=function(e){if(e.key==='Enter') connectToken()};
+  var t0=$('#t-off'); if(t0) t0.onclick=function(){setToken('');drawAdmin();toast('Ο browser αποσυνδέθηκε')};
+  var dp=$('#d-pub'); if(dp) dp.onclick=function(){publish()};
+  var ap=$('#a-pub'); if(ap) ap.onclick=function(){saveArticle(true)};
+  var pp=$('#p-pub'); if(pp) pp.onclick=function(){saveProfile(true)};
   $$('[data-at]',d).forEach(function(b){b.onclick=function(){adminTab=b.getAttribute('data-at');editing=null;drawAdmin()}});
   var nb=$('#a-new'); if(nb) nb.onclick=function(){editing={id:newId(),title:'',category:'Πανεπιστήμιο',date:todayISO(),excerpt:'',body:'',outlet:'',url:'',status:'published',isNew:true};drawAdmin();$('#f-title').focus()};
   $$('[data-edit]',d).forEach(function(b){b.onclick=function(){var a=findArticle(b.getAttribute('data-edit')); if(a){editing=Object.assign({},a);drawAdmin()}}});
@@ -1128,7 +1155,7 @@ function bindAdmin(){
     delArticle(b.getAttribute('data-del'));
   }});
   var c=$('#a-cancel'); if(c) c.onclick=function(){editing=null;drawAdmin()};
-  var s=$('#a-save'); if(s) s.onclick=saveArticle;
+  var s=$('#a-save'); if(s) s.onclick=function(){saveArticle(false)};
   var ph=$('#p-photo'); if(ph) ph.onchange=function(){
     var f=ph.files&&ph.files[0]; if(!f) return;
     var img=new Image(), url=URL.createObjectURL(f);
@@ -1143,77 +1170,185 @@ function bindAdmin(){
     img.src=url;
   };
   var prm=$('#photo-rm'); if(prm) prm.onclick=function(){pendingPhoto='';var pv=$('#photo-prev');pv.hidden=true;pv.removeAttribute('src')};
-  var ps=$('#p-save'); if(ps) ps.onclick=saveProfile;
-  var pr=$('#p-reset'); if(pr) pr.onclick=function(){ if(!pr.classList.contains('arm')){pr.classList.add('arm');pr.textContent='Επιβεβαίωση επαναφοράς';return} profile=Object.assign({},DEFAULT_PROFILE); persistProfile(profile).then(function(){renderAll();drawAdmin();toast('Έγινε επαναφορά')}) };
+  var ps=$('#p-save'); if(ps) ps.onclick=function(){saveProfile(false)};
+  var pr=$('#p-reset'); if(pr) pr.onclick=function(){ if(!pr.classList.contains('arm')){pr.classList.add('arm');pr.textContent='Επιβεβαίωση επαναφοράς';return} persistProfile(null).then(function(){profile=Object.assign({},DEFAULT_PROFILE);pendingPhoto=null;renderAll();drawAdmin();toast('Έγινε επαναφορά. Δημοσιεύστε την από την καρτέλα «Άρθρα»')}) };
 }
-function saveArticle(){
+function saveArticle(andPublish){
   var a=editing; if(!a) return;
   var t=val('f-title').trim(), b=val('f-body').trim();
   if(!t||!b){toast('Συμπληρώστε τίτλο και κείμενο');return}
   var u=val('f-url').trim(); if(u && !isHttps(u)){toast('Ο σύνδεσμος πρέπει να ξεκινά με https://');return}
-  var out={id:a.id,title:t,category:val('f-cat').trim()||'Γενικά',date:val('f-date')||todayISO(),excerpt:val('f-excerpt').trim(),title_en:val('f-title-en').trim(),excerpt_en:val('f-excerpt-en').trim(),body:b,outlet:val('f-outlet').trim(),url:u,status:val('f-status')==='draft'?'draft':'published'};
+  var out=Object.assign({},a,{id:a.id,title:t,category:val('f-cat').trim()||'Γενικά',date:val('f-date')||todayISO(),excerpt:val('f-excerpt').trim(),title_en:val('f-title-en').trim(),excerpt_en:val('f-excerpt-en').trim(),body:b,outlet:val('f-outlet').trim(),url:u,status:!andPublish&&val('f-status')==='draft'?'draft':'published'}); delete out.isNew;
   if(!dbApi){toast('Η αποθήκευση δεν είναι διαθέσιμη εδώ');return}
   Promise.resolve(dbApi.doc('articles/'+out.id).set(out)).then(function(){
     var cur=(dbArticles||[]).filter(function(x){return x.id!==out.id}); cur.push(out); dbArticles=cur;
-    editing=null; renderAll(); drawAdmin(); toast(out.status==='draft'?'Αποθηκεύτηκε ως πρόχειρο':'Αποθηκεύτηκε. Κατεβάστε το data.json για δημοσίευση');
+    editing=null; renderAll(); drawAdmin();
+    if(andPublish) return publish(out.id);
+    toast(out.status==='draft'?'Αποθηκεύτηκε ως πρόχειρο':'Αποθηκεύτηκε σε αυτόν τον browser. Δεν έχει δημοσιευθεί ακόμη');
   }).catch(function(){toast('Η αποθήκευση απέτυχε. Δοκιμάστε ξανά.')});
 }
 function delArticle(id){
   if(!dbApi){toast('Η διαγραφή δεν είναι διαθέσιμη εδώ');return}
   Promise.resolve(dbApi.doc('articles/'+id).delete()).then(function(){
-    dbArticles=(dbArticles||[]).filter(function(x){return x.id!==id}); renderAll(); drawAdmin(); toast('Το άρθρο διαγράφηκε');
+    dbArticles=(dbArticles||[]).filter(function(x){return x.id!==id}); renderAll(); drawAdmin(); toast(pend.del[id]?'Διαγράφηκε εδώ. Πατήστε «Δημοσίευση αλλαγών» για να φύγει και από τον ιστότοπο':'Το άρθρο διαγράφηκε');
   }).catch(function(){toast('Η διαγραφή απέτυχε')});
 }
 function persistProfile(p){ if(!dbApi) return Promise.reject(); return Promise.resolve(dbApi.doc('site/profile').set(p)); }
-function saveProfile(){
+function saveProfile(andPublish){
   var keys=['name','titleLine','tagline','roleAcad','roleInst','rolePublic','bio','positions','areas','pubs','teaching','email','address','links','highlightTitle','highlightText','education','news'];
   var p={}; keys.forEach(function(k){p[k]=val('p-'+k).trim()});
   if(!p.name){toast('Το όνομα δεν μπορεί να είναι κενό');return}
   p.photo = pendingPhoto!==null ? pendingPhoto : (profile.photo||'');
   var bad=rows(p.links).filter(function(r){return !isHttps(r[1])}); if(bad.length){toast('Κάθε σύνδεσμος πρέπει να ξεκινά με https://');return}
   if(!dbApi){toast('Η αποθήκευση δεν είναι διαθέσιμη εδώ');return}
-  persistProfile(p).then(function(){ profile=Object.assign({},DEFAULT_PROFILE,p); pendingPhoto=null; renderAll(); toast('Τα κείμενα αποθηκεύτηκαν') }).catch(function(){toast('Η αποθήκευση απέτυχε')});
+  persistProfile(p).then(function(){ profile=Object.assign({},DEFAULT_PROFILE,p); pendingPhoto=null; renderAll(); if(andPublish) return publish('profile'); toast('Αποθηκεύτηκαν σε αυτόν τον browser. Δεν έχουν δημοσιευθεί ακόμη') }).catch(function(){toast('Η αποθήκευση απέτυχε')});
 }
 
 /* ================= Σύνδεση με τη βάση ================= */
 function snapDocs(s){ if(!s) return []; if(Array.isArray(s)) return s; if(s.docs) return s.docs; var o=[]; if(s.forEach) s.forEach(function(d){o.push(d)}); return o }
 function dataOf(d){ if(!d) return null; if(typeof d.data==='function') return d.data(); if(d.data && typeof d.data==='object') return d.data; return d }
 
-var localProfile=null;
+/* Ό,τι αλλάζει στη Διαχείριση κρατιέται ως εκκρεμότητα (pend) πάνω από τη ζωντανή έκδοση (live).
+   Η δημοσίευση διαβάζει πρώτα το τρέχον data.json και περνά μόνο τις εκκρεμότητες,
+   ώστε δύο υπολογιστές να μη σβήνουν ο ένας τα άρθρα του άλλου. */
+var GH={owner:'gmalapetsa',repo:'gpanagiotopoulos',branch:'main',file:'data.json'};
+GH.api='https://api.github.com/repos/'+GH.owner+'/'+GH.repo;
+GH.newToken='https://github.com/settings/personal-access-tokens/new?name=giorgospanagiotopoulos.gr&target_name='+GH.owner+'&expires_in=366&contents=write';
+var live={profile:null,articles:[]}, pend={up:{},del:{}}, memToken='', publishing=false;
+
+function ghToken(){ return memToken||lsGet('gp-token')||'' }
+function setToken(t){ memToken=t; if(t) lsSet('gp-token',t); else try{localStorage.removeItem('gp-token')}catch(e){} }
+function savePend(){ lsSet('gp-pending',JSON.stringify(pend)) }
+function liveArticle(id){ return live.articles.filter(function(x){return x.id===id})[0]||null }
+function isPending(id){ var a=pend.up[id]; return !!a && (a.status!=='draft' || !!liveArticle(id)) }
+function pendingCount(){ return Object.keys(pend.up).filter(isPending).length+Object.keys(pend.del).length+('profile' in pend?1:0) }
+function stateLabel(a){ return isPending(a.id)?'<b style="color:var(--atext)">'+(liveArticle(a.id)?'Αλλαγές που δεν δημοσιεύθηκαν':'Δεν έχει δημοσιευθεί')+'</b>':(a.status==='draft'?'Πρόχειρο':'Δημοσιευμένο') }
+
+/* Εφαρμόζει εκκρεμότητες στο data. forSite: τα πρόχειρα μένουν έξω, γιατί το data.json είναι δημόσιο. */
+function applyPending(data,only,forSite){
+  var arts=data.articles.slice(), prof=data.profile;
+  Object.keys(pend.del).forEach(function(id){ if(!only||only===id) arts=arts.filter(function(x){return x.id!==id}) });
+  Object.keys(pend.up).forEach(function(id){
+    if(only&&only!==id) return;
+    var a=pend.up[id], i=arts.map(function(x){return x.id}).indexOf(id);
+    if(forSite&&a.status==='draft'){ if(i>=0) arts.splice(i,1) }
+    else if(i>=0) arts[i]=a; else arts.unshift(a);
+  });
+  if('profile' in pend && (!only||only==='profile')) prof=pend.profile;
+  return {profile:prof,articles:arts};
+}
+/* Σβήνει όσες εκκρεμότητες υπάρχουν ήδη στη ζωντανή έκδοση. */
+function prunePending(){
+  Object.keys(pend.up).forEach(function(id){ if(JSON.stringify(pend.up[id])===JSON.stringify(liveArticle(id))) delete pend.up[id] });
+  Object.keys(pend.del).forEach(function(id){ if(!liveArticle(id)) delete pend.del[id] });
+  if('profile' in pend && JSON.stringify(pend.profile)===JSON.stringify(live.profile)) delete pend.profile;
+  savePend();
+}
+function setLive(data){
+  live={profile:data.profile||null,articles:(Array.isArray(data.articles)?data.articles:[]).filter(function(x){return x&&x.id&&x.title})};
+}
+function useLive(data){ setLive(data); prunePending(); showState() }
+function showState(){
+  var d=isAdmin?applyPending(live):live;
+  dbArticles=d.articles;
+  profile=Object.assign({},DEFAULT_PROFILE,d.profile&&d.profile.name?d.profile:{});
+  if(LANG==='en') profile=Object.assign({},profile,PROFILE_EN);
+}
 function makeLocalApi(){
-  function save(){ try{localStorage.setItem('gp-draft',JSON.stringify({profile:localProfile||profile,articles:dbArticles||[]}))}catch(e){} }
-  return { doc:function(path){ return {
+  return { doc:function(path){ var id=path.slice(9); return {
     set:function(obj){
-      if(path.indexOf('articles/')===0){ var id=path.slice(9); var arr=(dbArticles||[]).filter(function(x){return x.id!==id}); arr.push(obj); dbArticles=arr }
-      else if(path==='site/profile'){ localProfile=obj }
-      save(); return Promise.resolve();
+      if(path==='site/profile') pend.profile=obj; else { pend.up[id]=obj; delete pend.del[id] }
+      savePend(); return Promise.resolve();
     },
-    delete:function(){ var id=path.slice(9); dbArticles=(dbArticles||[]).filter(function(x){return x.id!==id}); save(); return Promise.resolve() }
+    delete:function(){ delete pend.up[id]; if(liveArticle(id)) pend.del[id]=1; savePend(); return Promise.resolve() }
   }}};
 }
+
+function b64enc(t){ var b=new TextEncoder().encode(t), o=''; for(var i=0;i<b.length;i+=8192) o+=String.fromCharCode.apply(null,b.subarray(i,i+8192)); return btoa(o) }
+function b64dec(t){ return new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\s/g,'')),function(c){return c.charCodeAt(0)})) }
+async function gh(method,path,body,token){
+  var o={method:method,cache:'no-store',headers:{Accept:'application/vnd.github+json',Authorization:'Bearer '+(token||ghToken())}}, r;
+  if(body){ o.body=JSON.stringify(body); o.headers['Content-Type']='application/json' }
+  try{ r=await fetch(GH.api+path,o) }catch(e){ throw {status:0} }
+  if(!r.ok) throw {status:r.status};
+  return r.json();
+}
+async function ghRead(){
+  var f=await gh('GET','/contents/'+GH.file+'?ref='+GH.branch), c=f.content;
+  if(!c) c=(await gh('GET','/git/blobs/'+f.sha)).content; /* αρχεία πάνω από 1 MB */
+  var d=JSON.parse(b64dec(c));
+  if(!d||!Array.isArray(d.articles)) throw {status:-1};
+  return {sha:f.sha,data:d};
+}
+function ghError(e){
+  var s=e&&e.status;
+  if(s===401) return 'Το κλειδί δεν ισχύει ή έχει λήξει. Βάλτε νέο στην καρτέλα «Σύνδεση»';
+  if(s===403||s===404) return 'Το κλειδί δεν έχει δικαίωμα δημοσίευσης σε αυτόν τον ιστότοπο';
+  if(s===0) return 'Δεν υπάρχει σύνδεση με το GitHub. Δοκιμάστε ξανά';
+  return 'Η δημοσίευση απέτυχε. Οι αλλαγές σας είναι αποθηκευμένες εδώ, δοκιμάστε ξανά';
+}
+function busy(on,id,label){
+  publishing=on; $$('.dfoot button').forEach(function(b){b.disabled=on});
+  var b=id&&$('#'+id); if(on&&b) b.textContent=label;
+}
+async function connectToken(){
+  var t=val('t-key').trim(); if(!t){toast('Επικολλήστε πρώτα το κλειδί');return}
+  if(publishing) return;
+  busy(true,'t-on','Έλεγχος…');
+  try{
+    /* Δοκιμή εγγραφής που δεν αλλάζει τίποτα στον ιστότοπο: ένα αρχείο που δεν μπαίνει σε καμία έκδοση. */
+    await gh('POST','/git/blobs',{content:'ok',encoding:'utf-8'},t);
+    setToken(t); busy(false); adminTab='articles';
+    try{ useLive((await ghRead()).data); renderAll() }catch(e){}
+    drawAdmin(); toast('Έτοιμο. Μπορείτε να δημοσιεύετε με ένα κουμπί');
+  }catch(e){ busy(false); var b=$('#t-on'); if(b) b.textContent='Σύνδεση'; toast(ghError(e)) }
+}
+/* only: id άρθρου ή 'profile'. Χωρίς αυτό δημοσιεύονται όλες οι εκκρεμότητες. */
+async function publish(only){
+  if(publishing) return;
+  if(!ghToken()){ adminTab='connect'; drawAdmin(); toast('Αποθηκεύτηκε. Κάντε πρώτα τη σύνδεση για να δημοσιευθεί'); return }
+  busy(true,only==='profile'?'p-pub':'d-pub','Δημοσίευση…');
+  try{
+    for(var i=0;;i++){
+      var cur=await ghRead(), next=applyPending(cur.data,only,true);
+      if(JSON.stringify(next)===JSON.stringify({profile:cur.data.profile,articles:cur.data.articles})) break;
+      var a=only&&pend.up[only];
+      try{
+        await gh('PUT','/contents/'+GH.file,{message:a?'Άρθρο: '+a.title:only==='profile'?'Ενημέρωση προφίλ':'Ενημέρωση από τη Διαχείριση',content:b64enc(JSON.stringify(next,null,2)),sha:cur.sha,branch:GH.branch});
+        break;
+      }catch(e){ if(e.status!==409||i>=2) throw e } /* κάποιος άλλος δημοσίευσε στο ενδιάμεσο */
+    }
+    busy(false); useLive(next); renderAll(); drawAdmin(); toast('Δημοσιεύθηκε. Θα φαίνεται στον ιστότοπο σε 1-2 λεπτά');
+  }catch(e){ busy(false); if(e&&e.status===401){setToken('');adminTab='connect'} drawAdmin(); toast(ghError(e)) }
+}
 function exportData(){
-  var data=JSON.stringify({profile:localProfile||(profile===DEFAULT_PROFILE?null:profile),articles:dbArticles||[]},null,2);
+  var data=JSON.stringify(applyPending(live,null,true),null,2);
   try{
     var b=new Blob([data],{type:'application/json'}), u=URL.createObjectURL(b), a=document.createElement('a');
     a.href=u; a.download='data.json'; document.body.appendChild(a); a.click(); document.body.removeChild(a); setTimeout(function(){URL.revokeObjectURL(u)},1500);
     toast('Κατέβηκε το data.json');
-  }catch(e){
-    try{navigator.clipboard.writeText(data).then(function(){toast('Αντιγράφηκε το περιεχόμενο')})}catch(e2){toast('Η λήψη απέτυχε')}
-  }
+  }catch(e){ toast('Η λήψη απέτυχε') }
+}
+function loadPending(){
+  try{ var p=JSON.parse(lsGet('gp-pending')||'null'); if(p&&p.up&&p.del) pend=p }catch(e){}
+  /* Πρόχειρα από την παλιά Διαχείριση: μεταφέρονται μία φορά όσα άρθρα δεν υπάρχουν στον ιστότοπο. */
+  try{
+    var old=JSON.parse(lsGet('gp-draft')||'null');
+    if(old&&live.articles.length){
+      (old.articles||[]).forEach(function(a){ if(a&&a.id&&a.title&&!liveArticle(a.id)&&!pend.up[a.id]) pend.up[a.id]=a });
+      lsSet('gp-draft-old',lsGet('gp-draft')); localStorage.removeItem('gp-draft'); savePend();
+    }
+  }catch(e){}
 }
 async function connect(){
   isAdmin = /[?&]admin(\b|=|&|$)/.test(location.search);
   var data=null;
-  try{ var r=await fetch('data.json',{cache:'no-store'}); if(r.ok) data=await r.json() }catch(e){}
-  var draft=null;
-  if(isAdmin){ try{ draft=JSON.parse(localStorage.getItem('gp-draft')||'null') }catch(e){} }
-  var src = draft || data;
-  if(src){
-    if(src.profile && src.profile.name){ profile=Object.assign({},DEFAULT_PROFILE,src.profile); localProfile=src.profile; }
-    dbArticles = Array.isArray(src.articles) ? src.articles.filter(function(x){return x&&x.id&&x.title}) : [];
-  }
-  if(LANG==='en') profile=Object.assign({},profile,PROFILE_EN);
-  if(isAdmin){ dbApi=makeLocalApi(); if(dbArticles===null) dbArticles=[]; }
+  /* Μετά από δημοσίευση ο ιστότοπος αργεί 1-2 λεπτά, γι' αυτό η Διαχείριση διαβάζει κατευθείαν από το GitHub. */
+  if(isAdmin && ghToken()) try{ data=(await ghRead()).data }catch(e){}
+  if(!data) try{ var r=await fetch('data.json',{cache:'no-store'}); if(r.ok) data=await r.json() }catch(e){}
+  if(data) setLive(data);
+  if(isAdmin){ dbApi=makeLocalApi(); loadPending(); if(data) prunePending(); }
+  if(data||isAdmin) showState();
   renderAll(); route();
 }
 
